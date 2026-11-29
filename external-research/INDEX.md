@@ -3,7 +3,7 @@
 One line per lead: what it is, where it is (a link), when it was checked, and its status
 (`new` / `tried, worked` / `tried, did not work` / `not for us`). Only /gr edits this file.
 
-Last swept: 2026-11-21 (FULL, first pass, by /gr in /lanes:fullscan). The project name does not say which game, so the PC titles are covered; most VR groundwork: Sands of Time, then Two Thrones, then PoP 2008 and Forgotten Sands. PCGamingWiki refused the reader (403). Every web line is `[reported]`: it is what a published page says, not something we measured.
+Last swept: 2026-11-29 (CHECK-IN, by /gr in /lanes:fullscan); first FULL pass 2026-11-21. The project name does not say which game, so the PC titles are covered; most VR groundwork: Sands of Time, then Two Thrones, then PoP 2008 and Forgotten Sands. PCGamingWiki refused the reader (403). Every web line is `[reported]`: it is what a published page says, not something we measured.
 
 ## Series facts
 - Sands of Time Remake: cancelled January 2026 (Ubisoft restructuring) - https://www.vice.com/en/article/what-happened-to-the-prince-of-persia-sands-of-time-remake/ - checked 2026-11-21 - new - [reported]
@@ -29,3 +29,11 @@ VorpX profiles for any PoP game; Luke Ross; Flat2VR; UUVR or UnityVRMod tests on
 
 ## Best first step [hypothesis]
 Sands of Time (GOG or Ubisoft): a stereo-correct shader fix, FOV and widescreen tools, and a known 60 FPS physics limit already exist. Two Thrones second. Check the Steam build against GOG, because the Helix fixes were tested on GOG.
+
+## Check-in 2026-11-29
+- PCGamingWiki, Prince of Persia (2008), two edits on 2026-11-21 (09:04 and 12:35 UTC, possibly after the first pass): the Widescreen resolution section now offers a binary-modified copy of the launcher that removes the maximum resolution cap; the other edit touches audio (OpenAL Soft) and the folder notes - https://www.pcgamingwiki.com/wiki/Prince_of_Persia_(2008) - checked 2026-11-29 - new - [reported]
+- That launcher is a changed copy of the publisher's binary, so it is not linked or used here; the registry resolution setting is the clean route for a headset-sized render - [hypothesis]
+- Not cited: an Android port of the Xbox 360 PoP 2008 built on the ReXGlue static recompiler (repo created 2026-11-24); its release APK would carry recompiled game code, and it is the Xbox 360 build - checked 2026-11-29 - not for us - [reported]
+- Still no PoP game on the VorpX supported-games list - https://www.vorpx.com/supported-games/ - checked 2026-11-29 - [reported]
+- Searched again, nothing found: a PoP 2008 VR mod, Luke Ross, Flat2VR, a 3Dmigoto or VorpX profile (web search and GitHub search) - checked 2026-11-29 - [reported]
+- A third-party VR mod for another 32-bit D3D9 game (Psychonauts, 2005) uses a d3d9 proxy into a DXVK fork with an OpenXR session; see the library inbox drop `2026-11-29-gr-dxvk-openxr-d3d9-vr-pattern.md` - checked 2026-11-29 - new - [reported]; the same route could fit the Scimitar and Jade titles - [hypothesis]
